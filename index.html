@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONCEPT — סטודיו לספרות גברים, חולון</title>
+<meta name="description" content="CONCEPT — מספרת גברים בחולון. תספורות, פייד, עיצוב זקן וגילוח במגבת חמה, בקצב שלכם.">
+<meta name="theme-color" content="#0d0c0b">
+<script>
+  /* Set language + direction before first paint, so English/French never flash Hebrew. */
+  (function () {
+    var L = ["he", "en", "fr"], q = new URLSearchParams(location.search).get("lang"), s = null;
+    try { s = localStorage.getItem("concept-lang"); } catch (e) {}
+    var l = L.indexOf(q) > -1 ? q : L.indexOf(s) > -1 ? s : "he";
+    if (l !== "he") {
+      var h = document.documentElement;
+      h.lang = l; h.dir = "ltr"; h.classList.add("i18n-pending");
+      setTimeout(function () { h.classList.remove("i18n-pending"); }, 2000);
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Karantina:wght@400;700&family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="skip">דלגו לתוכן</a>
+
+<!-- ===== Header ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="logo" data-i18n-attr="aria-label:logo.aria" aria-label="CONCEPT — לראש העמוד">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="pole"><rect x="14" y="5" width="12" height="30" rx="6"/></clipPath></defs><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="14" y="5" width="12" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.2"/><g clip-path="url(#pole)" stroke="currentColor" stroke-width="2.2"><path d="M8 14l24-10M8 22l24-10M8 30l24-10M8 38l24-10"/></g></svg>
+      <span class="logo__word">CONCEPT<small>BARBER STUDIO</small></span>
+    </a>
+    <nav class="nav__links" data-i18n-attr="aria-label:nav.aria" aria-label="ניווט ראשי">
+      <a href="#concept" data-i18n="nav.concept">הקונספט</a>
+      <a href="#services" data-i18n="nav.services">שירותים</a>
+      <a href="#works" data-i18n="nav.works">עבודות</a>
+      <a href="#team" data-i18n="nav.team">הצוות</a>
+      <a href="#academy" data-i18n="nav.academy">אקדמיה</a>
+      <a href="#space" data-i18n="nav.space">הסטודיו</a>
+      <a href="#visit" data-i18n="nav.visit">ביקור</a>
+    </nav>
+    <div class="lang" role="group" aria-label="שפה · Language · Langue">
+      <button type="button" data-lang="he" lang="he" aria-label="עברית" aria-pressed="true">עב</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-lang="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
+    <a href="#book" class="btn btn--small nav__cta" data-i18n="cta.book">קביעת תור</a>
+    <button class="burger" id="burger" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav data-i18n-attr="aria-label:drawer.aria" aria-label="ניווט נייד">
+    <a href="#concept" data-i18n="nav.concept">הקונספט</a>
+    <a href="#services" data-i18n="nav.services">שירותים</a>
+    <a href="#works" data-i18n="nav.works">עבודות</a>
+    <a href="#team" data-i18n="nav.team">הצוות</a>
+    <a href="#academy" data-i18n="nav.academy">אקדמיה</a>
+    <a href="#space" data-i18n="nav.space">הסטודיו</a>
+    <a href="#reviews" data-i18n="nav.reviews">ביקורות</a>
+    <a href="#faq" data-i18n="nav.faq">שאלות</a>
+    <a href="#visit" data-i18n="nav.visit">ביקור</a>
+    <a href="#book" class="btn" data-i18n="cta.book">קביעת תור</a>
+  </nav>
+</div>
+
+<main id="main">
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="hero__media">
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/hero.webp">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__shade"></div>
+  </div>
+  <div class="hero__content">
+    <p class="eyebrow rise" data-i18n="hero.eyebrow">סטודיו לספרות גברים · חולון</p>
+    <h1 class="rise" style="--d:.1s" data-i18n="hero.title">לא סתם תספורת.<br><em>קונספט.</em></h1>
+    <p class="hero__lead rise" style="--d:.2s" data-i18n="hero.lead">ספרים שמקשיבים לפני שהם חותכים, כיסא עור שלא בא לקום ממנו, ו־45 דקות שהן רק שלכם. בלי למהר ובלי תור בכניסה.</p>
+    <div class="hero__actions rise" style="--d:.3s">
+      <a href="#book" class="btn" data-i18n="cta.book">קביעת תור</a>
+      <a href="#prices" class="btn btn--ghost" data-i18n="hero.pricesBtn">למחירון</a>
+    </div>
+  </div>
+  <ul class="hero__facts">
+    <li data-i18n="facts.open"><span>פתוח</span>א׳–ה׳ <span dir="ltr">09:00–20:00</span> · ו׳ <span dir="ltr">08:00–15:00</span></li>
+    <li data-i18n="facts.addr"><span>כתובת</span>קדושי בלזן 2, חולון</li>
+    <li><span data-i18n="facts.phone">טלפון</span><a href="tel:+972548337122" dir="ltr">054-833-7122</a></li>
+  </ul>
+  <a href="#concept" class="scroll-cue" data-i18n-attr="aria-label:scroll" aria-label="גללו למטה"><span></span></a>
+</section>
+
+<!-- ===== The concept ===== -->
+<section class="story section" id="concept">
+  <div class="container story__grid">
+    <figure class="story__img reveal">
+      <img src="assets/flatlay.webp" data-i18n-attr="alt:story.alt" alt="סכין גילוח, מספריים, מסרקים, מברשת גילוח, רצועת עור וסינר על משטח אגוז" loading="lazy" width="1200" height="1490">
+      <figcaption data-i18n="story.cap">הכלים שלנו. כל אחד מושחז, מחוטא ומונח במקומו.</figcaption>
+    </figure>
+    <div class="story__text">
+      <p class="eyebrow reveal" data-i18n="story.eyebrow">הקונספט</p>
+      <h2 class="reveal" data-i18n="story.title">תספורת טובה<br>מתחילה בשיחה.</h2>
+      <p class="reveal" data-i18n="story.p1">CONCEPT נפתחה ב־2014 מתוך רעיון פשוט: מספרה שמתייחסת לתספורת כמו למלאכה. כל תור מתחיל בכמה דקות של שיחה – על השיער, על תווי הפנים, על הסגנון, ועל כמה זמן יש לכם בבוקר מול המראה.</p>
+      <p class="reveal" data-i18n="story.p2">משם זו עבודת ידיים: מספריים ומסרק, מכונה כשצריך, ובסוף מגבת חמה וסכין ישר. אנחנו לא דוחסים תור כל עשרים דקות, כי תספורת טובה לוקחת את הזמן שלה.</p>
+      <dl class="stats reveal">
+        <div><dt data-count="10">0</dt><dd data-i18n="stats.d1">שנים על הכיסא</dd></div>
+        <div><dt data-count="7">0</dt><dd data-i18n="stats.d2">ספרים, לכל אחד התמחות</dd></div>
+        <div><dt data-count="45" data-suffix=" דק׳" data-i18n-attr="data-suffix:unit.minSuffix">0</dt><dd data-i18n="stats.d3">לכל תספורת, בלי למהר</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section class="services section" id="services">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow reveal" data-i18n="svc.eyebrow">שירותים</p>
+      <h2 class="reveal" data-i18n="svc.title">המלאכה שלנו</h2>
+      <p class="section__sub reveal" data-i18n="svc.sub">משיער וזקן ועד טיפוח פנים וקרקפת. כל שירות מתחיל בהתייעצות קצרה ונגמר במראה שמתאים לכם. המחירון המלא ממש מתחת.</p>
+    </header>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__img"><img src="assets/svc-cut.webp" data-i18n-attr="alt:c1.alt" alt="ספר גוזר שיער כהה עם מספריים ומסרק" loading="lazy" width="1200" height="1490"><span class="card__min" data-min="45"></span></div>
+        <div class="card__body"><h3 data-i18n="c1.name">תספורת קלאסית</h3><p data-i18n="c1.desc">מספריים ומסרק, חפיפה ועיצוב עם מוצר</p><span class="price">120</span></div>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <div class="card__img"><img src="assets/svc-fade.webp" data-i18n-attr="alt:c2.alt" alt="גימור סקין פייד במכונת תספורת" loading="lazy" width="1200" height="1490"><span class="card__min" data-min="45"></span></div>
+        <div class="card__body"><h3 data-i18n="c2.name">סקין פייד</h3><p data-i18n="c2.desc">מעבר חלק מאפס, קווים חדים וגימור במספריים</p><span class="price">130</span></div>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <div class="card__img"><img src="assets/svc-beard.webp" data-i18n-attr="alt:c3.alt" alt="ספר מעצב זקן מלא עם מסרק ומספריים" loading="lazy" width="1200" height="1490"><span class="card__min" data-min="30"></span></div>
+        <div class="card__body"><h3 data-i18n="c3.name">עיצוב זקן</h3><p data-i18n="c3.desc">קווי מתאר, דילול ומגבת חמה, עם שמן זקן בסוף</p><span class="price">80</span></div>
+      </article>
+      <article class="card reveal" style="--d:.24s">
+        <div class="card__img"><img src="assets/svc-shave.webp" data-i18n-attr="alt:c4.alt" alt="לקוח בכיסא עור עם מגבת חמה מהבילה וספר עם סכין ישר" loading="lazy" width="1200" height="1490"><span class="card__min" data-min="40"></span></div>
+        <div class="card__body"><h3 data-i18n="c4.name">גילוח במגבת חמה</h3><p data-i18n="c4.desc">קצף חם, סכין ישר, שלוש מגבות ובאלם מרגיע</p><span class="price">110</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img src="assets/svc-color.webp" data-i18n-attr="alt:c5.alt" alt="ספר מורח צבע לטשטוש שיער אפור ברקות של לקוח" loading="lazy" width="1200" height="1500"><span class="card__min" data-min="40"></span></div>
+        <div class="card__body"><h3 data-i18n="c5.name">טשטוש שיבה</h3><p data-i18n="c5.desc">צבע עדין שמרכך את האפור בלי להעלים אותו. נראה טבעי, לא צבוע</p><span class="price">140</span></div>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <div class="card__img"><img src="assets/svc-facial.webp" data-i18n-attr="alt:c6.alt" alt="לקוח בכיסא עור עם מסכת חימר על הפנים" loading="lazy" width="1200" height="1500"><span class="card__min" data-min="40"></span></div>
+        <div class="card__body"><h3 data-i18n="c6.name">טיפול פנים לגבר</h3><p data-i18n="c6.desc">ניקוי, פילינג, מסכת חימר ומגבת חמה. העור נושם מחדש</p><span class="price">160</span></div>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <div class="card__img"><img src="assets/svc-wash.webp" data-i18n-attr="alt:c7.alt" alt="ידי ספר מעסות קרקפת בזמן חפיפה בכיור שחור" loading="lazy" width="1200" height="1500"><span class="card__min" data-min="20"></span></div>
+        <div class="card__body"><h3 data-i18n="c7.name">חפיפה ועיסוי קרקפת</h3><p data-i18n="c7.desc">שמפו לפי סוג השיער ועשר דקות של עיסוי. אפשר להוסיף לכל תספורת</p><span class="price">50</span></div>
+      </article>
+      <article class="card reveal" style="--d:.24s">
+        <div class="card__img"><img src="assets/svc-style.webp" data-i18n-attr="alt:c8.alt" alt="פומפדור מבריק עם פייד נמוך, מבט מהצד" loading="lazy" width="1200" height="1200"><span class="card__min" data-min="30"></span></div>
+        <div class="card__body"><h3 data-i18n="c8.name">עיצוב לאירוע</h3><p data-i18n="c8.desc">חפיפה, פן ועיצוב עם מוצר לפני חתונה, ראיון או צילומים</p><span class="price">90</span></div>
+      </article>
+    </div>
+
+    <div class="carte reveal" id="prices">
+      <div class="tabs" role="tablist" data-i18n-attr="aria-label:tabs.aria" aria-label="קטגוריות במחירון">
+        <button role="tab" aria-selected="true" aria-controls="tab-hair" id="t-hair" data-i18n="tabs.hair">שיער</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-beard" id="t-beard" tabindex="-1" data-i18n="tabs.beard">זקן וגילוח</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-care" id="t-care" tabindex="-1" data-i18n="tabs.care">טיפוח</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-pack" id="t-pack" tabindex="-1" data-i18n="tabs.pack">חבילות</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-shop" id="t-shop" tabindex="-1" data-i18n="tabs.shop">מוצרים</button>
+        <span class="tabs__ink" aria-hidden="true"></span>
+      </div>
+
+      <div class="panel" role="tabpanel" id="tab-hair" aria-labelledby="t-hair">
+        <ul class="items">
+          <li><div><h4><span data-i18n="c1.name">תספורת קלאסית</span><small data-min="45"></small></h4><p data-i18n="h1.desc">מספריים ומסרק, חפיפה, עיצוב</p></div><span>120</span></li>
+          <li><div><h4><span data-i18n="c2.name">סקין פייד</span><small data-min="45"></small></h4><p data-i18n="h2.desc">מכונה ומספריים, קווים חדים</p></div><span>130</span></li>
+          <li><div><h4><span data-i18n="h3.name">שיער ארוך</span><small data-min="60"></small></h4><p data-i18n="h3.desc">מספריים בלבד, שכבות ותנועה</p></div><span>150</span></li>
+          <li><div><h4><span data-i18n="h4.name">באז קאט</span><small data-min="25"></small></h4><p data-i18n="h4.desc">מכונה באורך אחיד וקווי מתאר</p></div><span>80</span></li>
+          <li><div><h4><span data-i18n="h5.name">ילדים עד גיל 12</span><small data-min="30"></small></h4><p data-i18n="h5.desc">בסבלנות, עם סוכרייה בסוף</p></div><span>90</span></li>
+          <li><div><h4><span data-i18n="h6.name">חיילים וסטודנטים</span><small data-min="45"></small></h4><p data-i18n="h6.desc">כל תספורת, בהצגת תעודה, א׳–ד׳ עד 16:00</p></div><span>100</span></li>
+          <li><div><h4><span data-i18n="h7.name">ריענון קווים</span><small data-min="15"></small></h4><p data-i18n="h7.desc">צוואר ואוזניים בין תספורות, עד שבועיים אחרי</p></div><span>40</span></li>
+          <li><div><h4><span data-i18n="h8.name">עיצוב בשיער</span><small data-min="20"></small></h4><p data-i18n="h8.desc">פס, קו או דוגמה בהשראה שלכם, בתוספת לתספורת</p></div><span>40+</span></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="tab-care" aria-labelledby="t-care" hidden>
+        <ul class="items">
+          <li><div><h4><span data-i18n="c5.name">טשטוש שיבה</span><small data-min="40"></small></h4><p data-i18n="k1.desc">שיער או זקן, צבע עדין בלי אמוניה</p></div><span>140</span></li>
+          <li><div><h4><span data-i18n="c6.name">טיפול פנים לגבר</span><small data-min="40"></small></h4><p data-i18n="k2.desc">ניקוי, פילינג, מסכה ומגבת חמה</p></div><span>160</span></li>
+          <li><div><h4><span data-i18n="c7.name">חפיפה ועיסוי קרקפת</span><small data-min="20"></small></h4><p data-i18n="k3.desc">שמפו, מרכך ועיסוי של עשר דקות</p></div><span>50</span></li>
+          <li><div><h4><span data-i18n="k4.name">סידור גבות</span><small data-min="10"></small></h4><p data-i18n="k4.desc">מספריים ותער, בלי שזה ייראה "מסודר מדי"</p></div><span>35</span></li>
+          <li><div><h4><span data-i18n="k5.name">שעווה לאף ולאוזניים</span><small data-min="10"></small></h4><p data-i18n="k5.desc">מהיר, נקי ופחות כואב ממה שנדמה</p></div><span>40</span></li>
+          <li><div><h4><span data-i18n="c8.name">עיצוב לאירוע</span><small data-min="30"></small></h4><p data-i18n="k6.desc">חפיפה, פן ועיצוב עם מוצר</p></div><span>90</span></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="tab-beard" aria-labelledby="t-beard" hidden>
+        <ul class="items">
+          <li><div><h4><span data-i18n="b1.name">סידור זקן</span><small data-min="20"></small></h4><p data-i18n="b1.desc">קיצור, קווי מתאר ושמן זקן</p></div><span>70</span></li>
+          <li><div><h4><span data-i18n="c3.name">עיצוב זקן</span><small data-min="30"></small></h4><p data-i18n="b2.desc">עם מגבת חמה ובאלם</p></div><span>80</span></li>
+          <li><div><h4><span data-i18n="c4.name">גילוח במגבת חמה</span><small data-min="40"></small></h4><p data-i18n="b3.desc">סכין ישר, קצף חם, שלוש מגבות</p></div><span>110</span></li>
+          <li><div><h4><span data-i18n="b4.name">גילוח ראש</span><small data-min="35"></small></h4><p data-i18n="b4.desc">סכין ישר ובאלם מרגיע לקרקפת</p></div><span>100</span></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="tab-pack" aria-labelledby="t-pack" hidden>
+        <ul class="items">
+          <li><div><h4><span data-i18n="p1.name">תספורת וזקן</span><small data-min="75"></small></h4><p data-i18n="p1.desc">הקומבו המבוקש ביותר</p></div><span>180</span></li>
+          <li><div><h4><span data-i18n="p2.name">הקונספט המלא</span><small data-min="120"></small></h4><p data-i18n="p2.desc">תספורת, עיצוב זקן, גילוח במגבת חמה ומסכת פנים</p></div><span>290</span></li>
+          <li><div><h4><span data-i18n="p3.name">אבא ובן</span><small data-min="75"></small></h4><p data-i18n="p3.desc">שתי תספורות, אחת אחרי השנייה</p></div><span>190</span></li>
+          <li><div><h4><span data-i18n="p4.name">ריסט</span><small data-min="90"></small></h4><p data-i18n="p4.desc">תספורת, חפיפה ועיסוי קרקפת וטיפול פנים</p></div><span>290</span></li>
+          <li><div><h4><span data-i18n="p5.name">כרטיסייה ל־5 תספורות</span></h4><p data-i18n="p5.desc">תקפה לשנה, אפשר להעביר לחבר</p></div><span>540</span></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="tab-shop" aria-labelledby="t-shop" hidden>
+        <ul class="items">
+          <li><div><h4><span data-i18n="s1.name">קליי מאט</span></h4><p data-i18n="s1.desc">אחיזה חזקה, בלי ברק</p></div><span>85</span></li>
+          <li><div><h4><span data-i18n="s2.name">שמן זקן</span></h4><p data-i18n="s2.desc">ארז ותפוז, 30 מ״ל</p></div><span>75</span></li>
+          <li><div><h4><span data-i18n="s3.name">ספריי מלח ים</span></h4><p data-i18n="s3.desc">נפח וטקסטורה לשיער קצר</p></div><span>70</span></li>
+          <li><div><h4><span data-i18n="s4.name">באלם אפטרשייב</span></h4><p data-i18n="s4.desc">מרגיע, בלי אלכוהול</p></div><span>90</span></li>
+          <li><div><h4><span data-i18n="s5.name">פומייד על בסיס מים</span></h4><p data-i18n="s5.desc">ברק בינוני, נשטף בקלות</p></div><span>85</span></li>
+          <li><div><h4><span data-i18n="s6.name">שמפו לשיער ולזקן</span></h4><p data-i18n="s6.desc">מנטה ועץ תה, 250 מ״ל</p></div><span>65</span></li>
+          <li><div><h4><span data-i18n="s7.name">ערכת גילוח</span></h4><p data-i18n="s7.desc">מברשת, סבון גילוח וקערה, באריזת מתנה</p></div><span>240</span></li>
+          <li><div><h4><span data-i18n="s8.name">שובר מתנה</span></h4><p data-i18n="s8.desc">לכל סכום ולכל שירות, תקף לשנה</p></div><span>100+</span></li>
+        </ul>
+      </div>
+      <p class="carte__note" data-i18n="carte.note">המחירים בשקלים וכוללים מע״מ. אפשר לבטל או לשנות תור עד 4 שעות לפני.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Works / portfolio ===== -->
+<section class="works section" id="works">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow reveal" data-i18n="works.eyebrow">עבודות</p>
+      <h2 class="reveal" data-i18n="works.title">מהכיסא שלנו</h2>
+      <p class="section__sub reveal" data-i18n="works.sub">כמה מהתספורות של החודש האחרון. לחצו על תמונה כדי להגדיל, ותגידו לספר מה אהבתם.</p>
+    </header>
+    <div class="works__grid">
+      <button class="g w reveal" data-full="assets/work-1.webp" data-cap="מיד סקין פייד וקרופ טקסטורה · נדב" data-i18n-attr="data-cap:w1.cap">
+        <img src="assets/work-1.webp" data-i18n-attr="alt:w1.alt" alt="מיד סקין פייד עם קרופ טקסטורה, מבט מהצד" loading="lazy" width="1000" height="1000">
+        <span class="g__cap" data-i18n="w1.label"><strong>מיד סקין פייד</strong>קרופ טקסטורה · נדב</span>
+      </button>
+      <button class="g w reveal" style="--d:.06s" data-full="assets/work-2.webp" data-cap="שביל צד קלאסי במספריים · רון" data-i18n-attr="data-cap:w2.cap">
+        <img src="assets/work-2.webp" data-i18n-attr="alt:w2.alt" alt="תספורת שביל צד קלאסית במספריים" loading="lazy" width="1000" height="1000">
+        <span class="g__cap" data-i18n="w2.label"><strong>שביל צד קלאסי</strong>מספריים בלבד · רון</span>
+      </button>
+      <button class="g w reveal" style="--d:.12s" data-full="assets/work-3.webp" data-cap="זקן מלא מעוצב בקווים חדים · מוטי" data-i18n-attr="data-cap:w3.cap">
+        <img src="assets/work-3.webp" data-i18n-attr="alt:w3.alt" alt="זקן מלא כהה מעוצב עם קווי לחי וצוואר חדים" loading="lazy" width="1000" height="1000">
+        <span class="g__cap" data-i18n="w3.label"><strong>זקן מלא</strong>קווים חדים · מוטי</span>
+      </button>
+      <button class="g w reveal" data-full="assets/work-4.webp" data-cap="טייפר פייד לשיער מתולתל · נדב" data-i18n-attr="data-cap:w4.cap">
+        <img src="assets/work-4.webp" data-i18n-attr="alt:w4.alt" alt="שיער מתולתל עם טייפר פייד ותלתלים מוגדרים למעלה" loading="lazy" width="1000" height="1000">
+        <span class="g__cap" data-i18n="w4.label"><strong>תלתלים וטייפר</strong>שיער מתולתל · נדב</span>
+      </button>
+      <button class="g w reveal" style="--d:.06s" data-full="assets/work-5.webp" data-cap="ג׳נטלמן קלאסי עם זקן אפור · מוטי" data-i18n-attr="data-cap:w5.cap">
+        <img src="assets/work-5.webp" data-i18n-attr="alt:w5.alt" alt="גבר עם שיער כסוף בתספורת קלאסית וזקן אפור מסודר" loading="lazy" width="1000" height="1000">
+        <span class="g__cap" data-i18n="w5.label"><strong>ג׳נטלמן קלאסי</strong>שיער כסוף · מוטי</span>
+      </button>
+      <button class="g w reveal" style="--d:.12s" data-full="assets/work-6.webp" data-cap="פומפדור ולואו פייד · עומר" data-i18n-attr="data-cap:w6.cap">
+        <img src="assets/work-6.webp" data-i18n-attr="alt:w6.alt" alt="פומפדור מבריק עם פייד נמוך" loading="lazy" width="1000" height="1000">
+        <span class="g__cap" data-i18n="w6.label"><strong>פומפדור</strong>לואו פייד · עומר</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Parallax quote ===== -->
+<section class="quote" data-i18n-attr="aria-label:quote.aria" aria-label="הגישה שלנו">
+  <div class="quote__bg" style="background-image:url('assets/tools-steam.webp')"></div>
+  <blockquote class="reveal">
+    <p data-i18n="quote.text">״תספורת טובה רואים ביום הראשון.<br>תספורת מצוינת רואים אחרי שלושה שבועות.״</p>
+    <cite data-i18n="quote.cite">רון אלמוג, מייסד</cite>
+  </blockquote>
+</section>
+
+<!-- ===== Founder ===== -->
+<section class="founder section" id="founder">
+  <div class="container founder__grid">
+    <div class="founder__text">
+      <p class="eyebrow reveal" data-i18n="founder.eyebrow">המייסד</p>
+      <h2 class="reveal" data-i18n="founder.name">רון אלמוג</h2>
+      <p class="reveal" data-i18n="founder.p1">רון התחיל לספר בגיל 17, במספרה של סבא שלו ביפו. אחר כך באו שנים בלונדון ובברלין, במספרות שבהן תור לוקח שעה ואף אחד לא מסתכל על השעון.</p>
+      <p class="reveal" data-i18n="founder.p2">ב־2014 הוא חזר לחולון ופתח את CONCEPT: מקום שמחבר את הדיוק של הספרות הקלאסית עם הסגנון של היום. הוא עדיין על הכיסא חמישה ימים בשבוע.</p>
+      <p class="signature reveal" data-i18n="founder.name">רון אלמוג</p>
+    </div>
+    <figure class="founder__img reveal">
+      <img src="assets/founder.webp" data-i18n-attr="alt:founder.alt" alt="רון אלמוג, מייסד CONCEPT, עומד בסטודיו בידיים שלובות" loading="lazy" width="1200" height="1490">
+    </figure>
+  </div>
+</section>
+
+<!-- ===== Team ===== -->
+<section class="team section" id="team">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow reveal" data-i18n="team.eyebrow">הצוות</p>
+      <h2 class="reveal" data-i18n="team.title">שבעה ספרים, סטנדרט אחד</h2>
+      <p class="section__sub reveal" data-i18n="team.sub">לכל אחד יד משלו ותחום שהוא הכי אוהב. אפשר לבחור ספר כשקובעים תור, או לספר לנו מה אתם מחפשים ולתת לנו להתאים.</p>
+    </header>
+    <div class="crew">
+      <article class="member reveal">
+        <div class="member__img"><img src="assets/team-1.webp" data-i18n-attr="alt:t1.alt" alt="נדב, ספר עם שיער מתולתל ושפם, מחזיק מסרק ומספריים" loading="lazy" width="1200" height="1490"></div>
+        <h3 data-i18n="t1.name">נדב כהן</h3><p class="member__role" data-i18n="t1.role">פייד וטקסטורות</p><p data-i18n="t1.bio">מומחה לשיער מתולתל ולמעברים חלקים. שש שנים בסטודיו, ומלמד את קורס הפייד באקדמיה. על הכיסא בימים א׳–ה׳.</p>
+      </article>
+      <article class="member reveal" style="--d:.1s">
+        <div class="member__img"><img src="assets/team-2.webp" data-i18n-attr="alt:t2.alt" alt="שירה, ספרית עם תספורת קצרה, מחזיקה מכונת תספורת" loading="lazy" width="1200" height="1490"></div>
+        <h3 data-i18n="t2.name">שירה לוי</h3><p class="member__role" data-i18n="t2.role">עבודת מכונה ועיצובים</p><p data-i18n="t2.bio">קווים חדים, עיצובים בשיער וסבלנות אינסופית לילדים. חמש שנים בסטודיו. על הכיסא בימים ב׳–ו׳.</p>
+      </article>
+      <article class="member reveal" style="--d:.2s">
+        <div class="member__img"><img src="assets/team-3.webp" data-i18n-attr="alt:t3.alt" alt="מוטי, ספר ותיק עם זקן אפור ומשקפיים, מחזיק סכין גילוח" loading="lazy" width="1200" height="1490"></div>
+        <h3 data-i18n="t3.name">מוטי ברק</h3><p class="member__role" data-i18n="t3.role">קלאסיקה וגילוח</p><p data-i18n="t3.bio">35 שנה על הכיסא. תספורות קלאסיות וגילוח בסכין ישר, כמו פעם. מלמד את סדנת הגילוח. על הכיסא בימים א׳, ג׳ וה׳.</p>
+      </article>
+      <article class="member reveal">
+        <div class="member__img"><img src="assets/team-4.webp" data-i18n-attr="alt:t4.alt" alt="עומר, ספר עם פומפדור וזקן קצר, מחזיק סכין גילוח ומסרק" loading="lazy" width="1200" height="1500"></div>
+        <h3 data-i18n="t4.name">עומר דהן</h3><p class="member__role" data-i18n="t4.role">פומפדור ורטרו</p><p data-i18n="t4.bio">אוהב תספורות של שנות ה־50 ומוצרים עם ברק. הגיע אלינו ממספרה בניו יורק לפני ארבע שנים. על הכיסא בימים א׳–ד׳.</p>
+      </article>
+      <article class="member reveal" style="--d:.1s">
+        <div class="member__img"><img src="assets/team-5.webp" data-i18n-attr="alt:t5.alt" alt="מאיה, ספרית עם צמות ארוכות וקעקועים, מחזיקה מספריים" loading="lazy" width="1200" height="1500"></div>
+        <h3 data-i18n="t5.name">מאיה אזולאי</h3><p class="member__role" data-i18n="t5.role">שיער ארוך וטיפוח</p><p data-i18n="t5.bio">שכבות, תנועה ושיער עד הכתפיים. אחראית גם על טיפולי הפנים והטשטוש. שלוש שנים בסטודיו. על הכיסא בימים ג׳–ו׳.</p>
+      </article>
+      <article class="member reveal" style="--d:.2s">
+        <div class="member__img"><img src="assets/team-6.webp" data-i18n-attr="alt:t6.alt" alt="אלון, ספר צעיר עם תספורת קצרה ועגיל זהב, מחזיק מכונת תספורת" loading="lazy" width="1200" height="1500"></div>
+        <h3 data-i18n="t6.name">אלון מזרחי</h3><p class="member__role" data-i18n="t6.role">ספר צעיר</p><p data-i18n="t6.bio">בוגר האקדמיה שלנו, מחזור 2025. באז קאט, קרופ ופייד, במחיר מוזל של 20% בכל תור אצלו. על הכיסא בימים א׳–ה׳.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Academy / courses ===== -->
+<section class="academy section" id="academy">
+  <div class="container">
+    <div class="academy__intro">
+      <div class="academy__text">
+        <p class="eyebrow reveal" data-i18n="ac.eyebrow">האקדמיה</p>
+        <h2 class="reveal" data-i18n="ac.title">רוצים לעמוד<br>מאחורי הכיסא?</h2>
+        <p class="reveal" data-i18n="ac.p1">באקדמיה של CONCEPT מלמדים את המלאכה כמו שלמדנו אותה: בקבוצות קטנות של עד שישה תלמידים, עם ספרים שעובדים על הכיסא כל יום, ועם הרבה שעות של עבודה אמיתית על לקוחות.</p>
+        <p class="reveal" data-i18n="ac.p2">כל הקורסים כוללים ערכת כלים מקצועית, סינר ותעודת סיום. בוגרים מצטיינים מקבלים הצעה להתמחות בסטודיו, ואלון שלנו הוא ההוכחה.</p>
+        <ul class="academy__facts reveal">
+          <li data-i18n="ac.f1"><strong>6</strong>תלמידים לכל היותר בקבוצה</li>
+          <li data-i18n="ac.f2"><strong>120+</strong>בוגרים מאז 2019</li>
+          <li data-i18n="ac.f3"><strong>70%</strong>מהזמן עבודה מעשית</li>
+        </ul>
+      </div>
+      <div class="academy__imgs">
+        <img class="reveal" src="assets/academy-1.webp" data-i18n-attr="alt:ac.alt1" alt="תלמידים בסינרים מתרגלים תספורות על ראשי בובה ליד שולחן עבודה ארוך" loading="lazy" width="1200" height="1500">
+        <img class="reveal" style="--d:.12s" src="assets/academy-2.webp" data-i18n-attr="alt:ac.alt2" alt="מדריך מדגים פייד במכונה על לקוח ותלמידים צופים ורושמים" loading="lazy" width="1200" height="1500">
+      </div>
+    </div>
+
+    <div class="courses">
+      <article class="course reveal">
+        <p class="course__tag" data-i18n="co1.tag">למתחילים</p>
+        <h3 data-i18n="co1.name">ספרות מהיסוד</h3>
+        <p data-i18n="co1.desc">הקורס המלא למי שרוצה להפוך את זה למקצוע: אחיזת מספריים ומכונה, צורות ראש, תספורות קלאסיות ופייד, היגיינה ושירות לקוחות. בחודשיים האחרונים עובדים על לקוחות אמיתיים בסטודיו.</p>
+        <ul class="course__meta">
+          <li data-i18n="co1.m1"><span>משך</span>4 חודשים · 2 מפגשים בשבוע</li>
+          <li data-i18n="co1.m2"><span>מחזור הבא</span>4 בינואר 2027</li>
+          <li data-i18n="co1.m3"><span>מנחה</span>רון אלמוג</li>
+        </ul>
+        <p class="course__price"><span data-i18n="co1.price">8,900 ₪</span><small data-i18n="co.payments">עד 10 תשלומים</small></p>
+      </article>
+      <article class="course reveal" style="--d:.08s">
+        <p class="course__tag" data-i18n="co2.tag">לספרים</p>
+        <h3 data-i18n="co2.name">מאסטרקלאס פייד</h3>
+        <p data-i18n="co2.desc">לספרים שכבר עובדים ורוצים מעברים חלקים יותר: סקין פייד, טייפר, דרופ פייד ועבודה על שיער מתולתל. שלושה ימים אינטנסיביים עם דוגמנים בכל יום.</p>
+        <ul class="course__meta">
+          <li data-i18n="co2.m1"><span>משך</span>3 ימים · 24 שעות</li>
+          <li data-i18n="co2.m2"><span>מחזור הבא</span>15–17 בפברואר 2027</li>
+          <li data-i18n="co2.m3"><span>מנחה</span>נדב כהן</li>
+        </ul>
+        <p class="course__price"><span data-i18n="co2.price">2,400 ₪</span><small data-i18n="co.payments">עד 10 תשלומים</small></p>
+      </article>
+      <article class="course reveal" style="--d:.16s">
+        <p class="course__tag" data-i18n="co3.tag">לספרים</p>
+        <h3 data-i18n="co3.name">סדנת סכין ישר</h3>
+        <p data-i18n="co3.desc">גילוח קלאסי מהשחזה ועד המגבת האחרונה: הכנת העור, זוויות, מתיחה ועבודה בטוחה עם סכין ישר. כולל סכין, רצועת השחזה וערכת מגבות.</p>
+        <ul class="course__meta">
+          <li data-i18n="co3.m1"><span>משך</span>יומיים · 12 שעות</li>
+          <li data-i18n="co3.m2"><span>מחזור הבא</span>8–9 במרץ 2027</li>
+          <li data-i18n="co3.m3"><span>מנחה</span>מוטי ברק</li>
+        </ul>
+        <p class="course__price"><span data-i18n="co3.price">1,600 ₪</span><small data-i18n="co.payments">עד 10 תשלומים</small></p>
+      </article>
+      <article class="course reveal" style="--d:.24s">
+        <p class="course__tag" data-i18n="co4.tag">לכולם</p>
+        <h3 data-i18n="co4.name">טיפוח עצמי לגבר</h3>
+        <p data-i18n="co4.desc">ערב אחד, בלי ניסיון קודם: איך לסדר זקן בבית, לבחור מוצר לשיער, להתגלח בלי גירוי ולהחזיק תספורת עוד שבוע. עם בירה, ועם ערכת מוצרים שלוקחים הביתה.</p>
+        <ul class="course__meta">
+          <li data-i18n="co4.m1"><span>משך</span>ערב אחד · 3 שעות</li>
+          <li data-i18n="co4.m2"><span>מתי</span>יום ד׳ האחרון בכל חודש</li>
+          <li data-i18n="co4.m3"><span>מנחה</span>מאיה אזולאי</li>
+        </ul>
+        <p class="course__price"><span data-i18n="co4.price">390 ₪</span><small data-i18n="co4.small">כולל ערכה בשווי 150 ₪</small></p>
+      </article>
+    </div>
+    <p class="academy__cta reveal"><a class="btn" href="https://wa.me/972548337122" data-i18n="ac.cta">לפרטים ולהרשמה</a> <span data-i18n="ac.ctaNote">או התקשרו ובקשו את האקדמיה. נחזור אליכם תוך יום עבודה.</span></p>
+  </div>
+</section>
+
+<!-- ===== Space / Gallery ===== -->
+<section class="space section" id="space">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow reveal" data-i18n="space.eyebrow">הסטודיו</p>
+      <h2 class="reveal" data-i18n="space.title">מקום שנעים להישאר בו</h2>
+    </header>
+    <div class="gallery">
+      <button class="g g--wide reveal" data-full="assets/hero.webp" data-cap="אולם הכיסאות · ארבע עמדות, מראות פליז ואור חם" data-i18n-attr="data-cap:g1.cap">
+        <img src="assets/hero.webp" data-i18n-attr="alt:g1.alt" alt="שורת כיסאות ספר מעור מול מראות עגולות במסגרת פליז" loading="lazy" width="2400" height="1340">
+        <span class="g__cap" data-i18n="g1.label"><strong>אולם הכיסאות</strong>ארבע עמדות, מראות פליז ואור חם</span>
+      </button>
+      <button class="g reveal" style="--d:.08s" data-full="assets/lounge.webp" data-cap="הלאונג׳ · אספרסו, תקליטים וספת עור" data-i18n-attr="data-cap:g2.cap">
+        <img src="assets/lounge.webp" data-i18n-attr="alt:g2.alt" alt="פינת המתנה עם ספת צ׳סטרפילד מעור, פטיפון ומכונת אספרסו" loading="lazy" width="2400" height="1340">
+        <span class="g__cap" data-i18n="g2.label"><strong>הלאונג׳</strong>אספרסו, תקליטים וספת עור</span>
+      </button>
+      <button class="g reveal" style="--d:.16s" data-full="assets/station.webp" data-cap="העמדה · כל כלי במקום שלו" data-i18n-attr="data-cap:g3.cap">
+        <img src="assets/station.webp" data-i18n-attr="alt:g3.alt" alt="עמדת ספר עם מראה עגולה, משטח שיש שחור וכלים מסודרים" loading="lazy" width="2400" height="1340">
+        <span class="g__cap" data-i18n="g3.label"><strong>העמדה</strong>כל כלי במקום שלו</span>
+      </button>
+      <button class="g g--wide reveal" style="--d:.24s" data-full="assets/storefront.webp" data-cap="הכניסה · קדושי בלזן 2, חולון" data-i18n-attr="data-cap:g4.cap">
+        <img src="assets/storefront.webp" data-i18n-attr="alt:g4.alt" alt="חזית המספרה בלילה אחרי גשם, עם השלט CONCEPT מעל חלון מואר" loading="lazy" width="2400" height="1340">
+        <span class="g__cap" data-i18n="g4.label"><strong>הכניסה</strong>קדושי בלזן 2, חולון</span>
+      </button>
+    </div>
+
+    <div class="experiences">
+      <article class="exp reveal"><span class="exp__n">01</span><h3 data-i18n="e1.name">מועדון CONCEPT</h3><p data-i18n="e1.desc">תספורת כל שלושה שבועות בתור קבוע, ו־15% הנחה על מוצרים.</p><span class="exp__p" data-i18n="e1.price">320 ₪ לחודש</span></article>
+      <article class="exp reveal" style="--d:.08s"><span class="exp__n">02</span><h3 data-i18n="e2.name">חבילת חתן</h3><p data-i18n="e2.desc">תספורת ניסיון, עיצוב זקן, ובבוקר החתונה גילוח במגבת חמה ובירה קרה.</p><span class="exp__p" data-i18n="e2.price">650 ₪</span></article>
+      <article class="exp reveal" style="--d:.16s"><span class="exp__n">03</span><h3 data-i18n="e3.name">אירוע פרטי</h3><p data-i18n="e3.desc">כל הסטודיו לכם ולחברים: מסיבת רווקים, יום צילומים או ערב צוות.</p><span class="exp__p" data-i18n="e3.price">בתיאום מראש</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section class="voices section" id="reviews" data-i18n-attr="aria-label:voices.aria" aria-label="מה הלקוחות אומרים">
+  <div class="container">
+    <p class="eyebrow voices__eyebrow" data-i18n="rv.eyebrow">מה הלקוחות אומרים</p>
+    <div class="voices__track" id="voices">
+      <figure class="voice is-active">
+        <blockquote data-i18n="r1.text">״הפעם הראשונה שספר שאל אותי איך אני מסדר את השיער בבוקר, לפני שנגע במספריים. שלושה שבועות אחרי, זה עדיין נראה מעולה.״</blockquote>
+        <figcaption data-i18n="r1.by">עידו מ. · רמת גן</figcaption>
+      </figure>
+      <figure class="voice">
+        <blockquote data-i18n="r2.text">״באתי עם החברים בבוקר החתונה. גילוח במגבת חמה, בירה, מוזיקה טובה. הרגשתי כמו בסרט.״</blockquote>
+        <figcaption data-i18n="r2.by">יונתן ש. · חולון</figcaption>
+      </figure>
+      <figure class="voice">
+        <blockquote data-i18n="r3.text">״הבן שלי שונא מספרות. אצל שירה הוא ישב רגוע עשרים דקות ויצא עם חיוך. חוזרים כל חודש.״</blockquote>
+        <figcaption data-i18n="r3.by">דנה א. · גבעתיים</figcaption>
+      </figure>
+      <figure class="voice">
+        <blockquote data-i18n="r4.text">״עשר שנים חיפשתי מישהו שיבין שיער מתולתל. נדב הבין בחמש דקות.״</blockquote>
+        <figcaption data-i18n="r4.by">אביב ר. · יפו</figcaption>
+      </figure>
+      <figure class="voice">
+        <blockquote data-i18n="r5.text">״הגילוח של מוטי זה טקס. יצאתי משם עם עור של תינוק ושלווה של יום חופש.״</blockquote>
+        <figcaption data-i18n="r5.by">משה ק. · הרצליה</figcaption>
+      </figure>
+    </div>
+    <div class="voices__dots" role="tablist" data-i18n-attr="aria-label:dots.aria" aria-label="בחירת המלצה">
+      <button data-i18n-attr="aria-label:dots.1" aria-label="המלצה 1" aria-selected="true"></button>
+      <button data-i18n-attr="aria-label:dots.2" aria-label="המלצה 2" aria-selected="false"></button>
+      <button data-i18n-attr="aria-label:dots.3" aria-label="המלצה 3" aria-selected="false"></button>
+      <button data-i18n-attr="aria-label:dots.4" aria-label="המלצה 4" aria-selected="false"></button>
+      <button data-i18n-attr="aria-label:dots.5" aria-label="המלצה 5" aria-selected="false"></button>
+    </div>
+
+    <div class="rating reveal">
+      <strong>4.9</strong>
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span data-i18n="rv.count">ממוצע של 860 ביקורות מלקוחות</span>
+    </div>
+
+    <div class="reviews">
+      <figure class="review reveal">
+        <span class="stars" data-i18n-attr="aria-label:rv.5" aria-label="5 מתוך 5">★★★★★</span>
+        <blockquote data-i18n="rv1.text">קבעתי באתר בשתי דקות, הגעתי ותוך דקה כבר הייתי עם אספרסו ביד. שירה עשתה לי פייד מושלם ואפילו הסבירה איך לסדר אותו בבית.</blockquote>
+        <figcaption data-i18n="rv1.by"><strong>גיא ל.</strong>סקין פייד · לפני שבוע</figcaption>
+      </figure>
+      <figure class="review reveal" style="--d:.06s">
+        <span class="stars" data-i18n-attr="aria-label:rv.5" aria-label="5 מתוך 5">★★★★★</span>
+        <blockquote data-i18n="rv2.text">עשיתי את מאסטרקלאס הפייד עם נדב. שלושה ימים שקידמו אותי יותר משנה של יוטיוב. הלקוחות שלי כבר שמים לב להבדל.</blockquote>
+        <figcaption data-i18n="rv2.by"><strong>תומר ב.</strong>בוגר מאסטרקלאס פייד · לפני חודש</figcaption>
+      </figure>
+      <figure class="review reveal" style="--d:.12s">
+        <span class="stars" data-i18n-attr="aria-label:rv.5" aria-label="5 מתוך 5">★★★★★</span>
+        <blockquote data-i18n="rv3.text">מאיה עשתה לי טשטוש שיבה ואף אחד בעבודה לא הבין מה השתנה, רק שאני נראה ״רענן״. בדיוק מה שרציתי.</blockquote>
+        <figcaption data-i18n="rv3.by"><strong>אלי ש.</strong>טשטוש שיבה · לפני שבועיים</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <span class="stars" data-i18n-attr="aria-label:rv.5" aria-label="5 מתוך 5">★★★★★</span>
+        <blockquote data-i18n="rv4.text">קניתי לאבא שלי שובר ליום הולדת 70. הוא חזר עם תספורת, גילוח וחיוך ענק, ומאז הוא הולך לשם לבד.</blockquote>
+        <figcaption data-i18n="rv4.by"><strong>נועה פ.</strong>שובר מתנה · לפני חודש</figcaption>
+      </figure>
+      <figure class="review reveal" style="--d:.06s">
+        <span class="stars" data-i18n-attr="aria-label:rv.4" aria-label="4 מתוך 5">★★★★☆</span>
+        <blockquote data-i18n="rv5.text">תספורת מעולה ואווירה מטורפת. כוכב אחד פחות רק כי קשה למצוא חניה בערב, אז תבואו ברגל או באופניים.</blockquote>
+        <figcaption data-i18n="rv5.by"><strong>רועי ד.</strong>תספורת וזקן · לפני 3 שבועות</figcaption>
+      </figure>
+      <figure class="review reveal" style="--d:.12s">
+        <span class="stars" data-i18n-attr="aria-label:rv.5" aria-label="5 מתוך 5">★★★★★</span>
+        <blockquote data-i18n="rv6.text">הלכתי אצל אלון, הספר הצעיר, בגלל המחיר. יצאתי עם אחת התספורות הכי טובות שהיו לי. הוא בדק כל צד פעמיים.</blockquote>
+        <figcaption data-i18n="rv6.by"><strong>עידן מ.</strong>קרופ ופייד · לפני 5 ימים</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq section" id="faq">
+  <div class="container faq__grid">
+    <header>
+      <p class="eyebrow reveal" data-i18n="faq.eyebrow">שאלות נפוצות</p>
+      <h2 class="reveal" data-i18n="faq.title">כל מה ששאלתם<br>(ומה שרציתם לשאול)</h2>
+      <p class="reveal" data-i18n="faq.sub">לא מצאתם תשובה? שלחו לנו הודעה, ונענה עוד היום.</p>
+    </header>
+    <div class="faq__list">
+      <details class="reveal"><summary data-i18n="q1.q">צריך לקבוע תור מראש?</summary><p data-i18n="q1.a">כן. קובעים תור מראש בטלפון או בוואטסאפ: <a href="https://wa.me/972548337122" dir="ltr">054-833-7122</a>. הגעה בלי תיאום עלולה לא להתקבל, ובימי שישי עובדים רק בתיאום מראש.</p></details>
+      <details class="reveal"><summary data-i18n="q2.q">מה אם אני מאחר?</summary><p data-i18n="q2.a">עד עשר דקות זה בסדר, ונעשה הכל כרגיל. מעבר לזה ננסה לקצר בלי לפגוע בתוצאה, ואם אין ברירה נקבע תור חדש באותו יום או בימים הקרובים.</p></details>
+      <details class="reveal"><summary data-i18n="q3.q">איך מבטלים או מזיזים תור?</summary><p data-i18n="q3.a">בטלפון או בוואטסאפ, עד 4 שעות לפני התור. ביטול מאוחר יותר או אי־הגעה עלולים לחייב בתשלום מלא.</p></details>
+      <details class="reveal"><summary data-i18n="q4.q">כל כמה זמן כדאי להסתפר?</summary><p data-i18n="q4.a">פייד נשאר חד בערך שבועיים־שלושה, תספורת קלאסית ארבעה־חמישה שבועות, ושיער ארוך שישה־שמונה שבועות. בין לבין אפשר לקפוץ לריענון קווים של רבע שעה.</p></details>
+      <details class="reveal"><summary data-i18n="q5.q">אתם מספרים גם נשים?</summary><p data-i18n="q5.a">בטח. אנחנו מתמחים בתספורות קצרות, פיקסי ואנדרקאט, לכל מי שרוצה. על שיער ארוך במיוחד נמליץ לכם בכנות אם אנחנו הכתובת הנכונה.</p></details>
+      <details class="reveal"><summary data-i18n="q6.q">איך אפשר לשלם?</summary><p data-i18n="q6.a">במזומן, בביט או בהעברה בנקאית. בשלב זה אין אפשרות לשלם באשראי.</p></details>
+      <details class="reveal"><summary data-i18n="q7.q">יש נגישות?</summary><p data-i18n="q7.a">הסטודיו בקומת קרקע עם כניסה ללא מדרגות ושירותים נגישים. אחד הכיסאות מתכוונן לגובה נמוך במיוחד. ספרו לנו מראש ונתכונן.</p></details>
+      <details class="reveal"><summary data-i18n="q8.q">צריך ניסיון כדי להירשם לאקדמיה?</summary><p data-i18n="q8.a">לקורס ״ספרות מהיסוד״ ולערב הטיפוח לא צריך שום ניסיון. המאסטרקלאס וסדנת הסכין מיועדים לספרים שכבר עובדים לפחות חצי שנה.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Booking ===== -->
+<section class="reserve section" id="book">
+  <div class="container reserve__grid">
+    <div class="reserve__intro">
+      <p class="eyebrow reveal" data-i18n="cta.book">קביעת תור</p>
+      <h2 class="reveal" data-i18n="book.title">הכיסא<br>מחכה לכם.</h2>
+      <p class="reveal" data-i18n="book.p">תורים נפתחים 30 יום מראש. לא מצאתם שעה שמתאימה? התקשרו, ונשתדל להכניס אתכם.</p>
+      <ul class="reserve__info reveal">
+        <li data-i18n="hours.1"><strong>א׳–ה׳</strong><span dir="ltr">09:00–20:00</span></li>
+        <li data-i18n="hours.2"><strong>ו׳ (בתיאום מראש)</strong><span dir="ltr">08:00–15:00</span></li>
+        <li data-i18n="hours.3"><strong>שבת</strong>סגור</li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="bookForm" novalidate>
+      <label class="field">
+        <span data-i18n="f.service">שירות</span>
+        <select name="service" id="fService" required>
+          <option value="" data-i18n="f.servicePick">בחרו שירות</option>
+          <option value="cut" data-i18n="c1.name">תספורת קלאסית</option>
+          <option value="fade" data-i18n="c2.name">סקין פייד</option>
+          <option value="beard" data-i18n="c3.name">עיצוב זקן</option>
+          <option value="shave" data-i18n="c4.name">גילוח במגבת חמה</option>
+          <option value="combo" data-i18n="p1.name">תספורת וזקן</option>
+          <option value="full" data-i18n="p2.name">הקונספט המלא</option>
+          <option value="kids" data-i18n="h5.name">ילדים עד גיל 12</option>
+          <option value="grey" data-i18n="c5.name">טשטוש שיבה</option>
+          <option value="facial" data-i18n="c6.name">טיפול פנים לגבר</option>
+          <option value="style" data-i18n="c8.name">עיצוב לאירוע</option>
+        </select>
+        <em class="err" data-i18n="f.servicePick">בחרו שירות</em>
+      </label>
+
+      <fieldset class="field barbers">
+        <legend data-i18n="f.barber">ספר</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="barber" value="any" checked><span data-i18n="b.any">מי שפנוי</span></label>
+          <label class="chip"><input type="radio" name="barber" value="ron"><span data-i18n="b.ron">רון</span></label>
+          <label class="chip"><input type="radio" name="barber" value="nadav"><span data-i18n="b.nadav">נדב</span></label>
+          <label class="chip"><input type="radio" name="barber" value="shira"><span data-i18n="b.shira">שירה</span></label>
+          <label class="chip"><input type="radio" name="barber" value="moti"><span data-i18n="b.moti">מוטי</span></label>
+          <label class="chip"><input type="radio" name="barber" value="omer"><span data-i18n="b.omer">עומר</span></label>
+          <label class="chip"><input type="radio" name="barber" value="maya"><span data-i18n="b.maya">מאיה</span></label>
+          <label class="chip"><input type="radio" name="barber" value="alon"><span data-i18n="b.alon">אלון</span></label>
+        </div>
+      </fieldset>
+
+      <div class="form__row">
+        <label class="field">
+          <span data-i18n="f.date">תאריך</span>
+          <input type="date" name="date" id="fDate" required>
+          <em class="err" data-i18n="f.dateErr">בחרו תאריך (פתוח א׳–ו׳, עד 30 יום מראש)</em>
+        </label>
+        <label class="field" id="timeField">
+          <span data-i18n="f.time">שעה</span>
+          <select name="time" id="fTime" required>
+            <option value="" data-i18n="f.timePick">בחרו שעה</option>
+            <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option>
+            <option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option>
+            <option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option>
+          </select>
+          <em class="err err--pick" data-i18n="f.timePick">בחרו שעה</em>
+          <em class="err err--fri" data-i18n="f.timeFri">בשישי התור האחרון ב־14:00</em>
+          <em class="err err--early" data-i18n="f.timeEarly">08:00 פנוי רק בימי שישי</em>
+        </label>
+      </div>
+
+      <div class="form__row">
+        <label class="field">
+          <span data-i18n="f.name">שם</span>
+          <input type="text" name="name" autocomplete="name" required minlength="2">
+          <em class="err" data-i18n="f.nameErr">איך קוראים לך?</em>
+        </label>
+        <label class="field">
+          <span data-i18n="f.phone">טלפון נייד</span>
+          <input type="tel" name="phone" autocomplete="tel" required pattern="05[0-9][\-\s]?[0-9]{3}[\-\s]?[0-9]{4}" dir="ltr">
+          <em class="err" data-i18n="f.phoneErr">מספר נייד, למשל 050-0000000</em>
+        </label>
+      </div>
+
+      <label class="field">
+        <span data-i18n="f.notes">משהו שכדאי שנדע? <small>(לא חובה)</small></span>
+        <textarea name="notes" rows="2" data-i18n-attr="placeholder:f.notesPh" placeholder="סגנון שאהבתם, רגישות בעור, תמונה להשראה…"></textarea>
+      </label>
+
+      <button type="submit" class="btn btn--block" data-i18n="f.submit">קביעת התור</button>
+      <p class="form__fine" data-i18n="f.fine">זה אתר לדוגמה, ולכן הטופס לא שולח שום מידע לשום מקום.</p>
+
+      <div class="form__done" id="formDone" hidden>
+        <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 27l7 7 15-16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3><span data-i18n="f.thanks">סגרנו,</span> <span id="doneName"></span><span data-i18n="f.bang">!</span></h3>
+        <p id="doneText"></p>
+        <button type="button" class="btn btn--ghost-dark" id="formAgain" data-i18n="f.again">תור נוסף</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer" id="visit">
+  <div class="container footer__grid">
+    <div>
+      <a href="#top" class="logo logo--lg">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="pole2"><rect x="14" y="5" width="12" height="30" rx="6"/></clipPath></defs><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="14" y="5" width="12" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.2"/><g clip-path="url(#pole2)" stroke="currentColor" stroke-width="2.2"><path d="M8 14l24-10M8 22l24-10M8 30l24-10M8 38l24-10"/></g></svg>
+        <span class="logo__word">CONCEPT<small>BARBER STUDIO</small></span>
+      </a>
+      <p class="footer__tag" data-i18n="footer.tag">סטודיו לספרות גברים · חולון · מאז 2014</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.howH">איך מגיעים</h4>
+      <p data-i18n="footer.how">קדושי בלזן 2<br>חולון</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.hoursH">שעות</h4>
+      <p data-i18n="footer.hours">א׳–ה׳ · <span dir="ltr">09:00–20:00</span><br>ו׳ · <span dir="ltr">08:00–15:00</span> (בתיאום מראש)<br>שבת · סגור</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.talkH">דברו איתנו</h4>
+      <p><a href="tel:+972548337122" dir="ltr">054-833-7122</a><br><a href="https://wa.me/972548337122" data-i18n="footer.waLink">וואטסאפ</a></p>
+      <div class="social">
+        <a href="#" data-i18n-attr="aria-label:social.ig" aria-label="אינסטגרם"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></a>
+        <a href="#" data-i18n-attr="aria-label:social.fb" aria-label="פייסבוק"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.3.2-.5.5-.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+        <a href="https://wa.me/972548337122" data-i18n-attr="aria-label:social.wa" aria-label="וואטסאפ"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.5 8.5c0 3 2.5 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer__base">
+    <p data-i18n="footer.base">© 2026 CONCEPT. אתר לדוגמה בלבד: השמות, המחירים וההמלצות דמיוניים. התמונות והווידאו נוצרו ב-ImagineArt.</p>
+    <a href="#top" data-i18n="footer.top">חזרה למעלה ↑</a>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" data-i18n-attr="aria-label:lb.aria" aria-label="תמונה מוגדלת" hidden>
+  <button class="lightbox__close" data-i18n-attr="aria-label:lb.close" aria-label="סגירה">×</button>
+  <button class="lightbox__nav lightbox__prev" data-i18n-attr="aria-label:lb.prev" aria-label="התמונה הקודמת">›</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lightbox__nav lightbox__next" data-i18n-attr="aria-label:lb.next" aria-label="התמונה הבאה">‹</button>
+</div>
+
+<a href="#book" class="fab" data-i18n="cta.book">קביעת תור</a>
+
+<script src="i18n.js?v=2" defer></script>
+<script src="script.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Full-size ImagineArt originals — the site uses the compressed files in assets/
+_originals/
+
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Local dev settings
+.claude/
