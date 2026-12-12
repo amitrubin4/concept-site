@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CONCEPT — סטודיו לספרות גברים, חולון</title>
+<meta name="claude:search" content="Draft website for CONCEPT, a men's barber studio in Holon. A one-page dark, brass-toned site in Hebrew, English and French with services, price list, haircut gallery, team, courses, FAQ and a demo booking form. Reviews, names and prices are sample content.">
 <meta name="description" content="CONCEPT — מספרת גברים בחולון. תספורות, פייד, עיצוב זקן וגילוח במגבת חמה, בקצב שלכם.">
 <meta name="theme-color" content="#0d0c0b">
 <script>
@@ -23,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Karantina:wght@400;700&family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero.webp">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -31,6 +32,7 @@
 
 <!-- ===== Header ===== -->
 <header class="nav" id="nav">
+  <p class="draft" data-i18n="draft.bar">טיוטה לתצוגה · הביקורות, השמות והמחירים לדוגמה בלבד</p>
   <div class="nav__inner">
     <a href="#top" class="logo" data-i18n-attr="aria-label:logo.aria" aria-label="CONCEPT — לראש העמוד">
       <svg viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="pole"><rect x="14" y="5" width="12" height="30" rx="6"/></clipPath></defs><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="14" y="5" width="12" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.2"/><g clip-path="url(#pole)" stroke="currentColor" stroke-width="2.2"><path d="M8 14l24-10M8 22l24-10M8 30l24-10M8 38l24-10"/></g></svg>
@@ -435,7 +437,7 @@
 <!-- ===== Testimonials ===== -->
 <section class="voices section" id="reviews" data-i18n-attr="aria-label:voices.aria" aria-label="מה הלקוחות אומרים">
   <div class="container">
-    <p class="eyebrow voices__eyebrow" data-i18n="rv.eyebrow">מה הלקוחות אומרים</p>
+    <p class="eyebrow voices__eyebrow" data-i18n="rv.eyebrow">ביקורות לדוגמה · לא של לקוחות אמיתיים</p>
     <div class="voices__track" id="voices">
       <figure class="voice is-active">
         <blockquote data-i18n="r1.text">״הפעם הראשונה שספר שאל אותי איך אני מסדר את השיער בבוקר, לפני שנגע במספריים. שלושה שבועות אחרי, זה עדיין נראה מעולה.״</blockquote>
@@ -469,7 +471,7 @@
     <div class="rating reveal">
       <strong>4.9</strong>
       <span class="stars" aria-hidden="true">★★★★★</span>
-      <span data-i18n="rv.count">ממוצע של 860 ביקורות מלקוחות</span>
+      <span data-i18n="rv.count">ציון לדוגמה, לא נתון אמיתי</span>
     </div>
 
     <div class="reviews">
@@ -672,7 +674,7 @@
 
 <a href="#book" class="fab" data-i18n="cta.book">קביעת תור</a>
 
-<script src="i18n.js?v=2" defer></script>
-<script src="script.js?v=2" defer></script>
+<script src="i18n.js?v=3" defer></script>
+<script src="script.js?v=3" defer></script>
 </body>
 </html>

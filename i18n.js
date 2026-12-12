@@ -512,13 +512,13 @@
     "ac.cta": "Details & sign-up",
     "ac.ctaNote": "Or call and ask for the academy. We'll get back to you within one working day.",
 
-    "rv.eyebrow": "What clients say",
+    "draft.bar": "Draft preview · reviews, names and prices are samples", "rv.eyebrow": "Sample reviews · not from real clients",
     "r4.text": "\"For ten years I looked for someone who gets curly hair. Nadav got it in five minutes.\"",
     "r4.by": "Aviv R. · Jaffa",
     "r5.text": "\"Moti's shave is a ritual. I walked out with baby-soft skin and the calm of a day off.\"",
     "r5.by": "Moshe K. · Herzliya",
     "dots.4": "Testimonial 4", "dots.5": "Testimonial 5",
-    "rv.count": "average of 860 client reviews",
+    "rv.count": "sample rating, not real data",
     "rv.5": "5 out of 5", "rv.4": "4 out of 5",
     "rv1.text": "Booked on the site in two minutes, and a minute after I arrived I had an espresso in hand. Shira gave me a perfect fade and even showed me how to style it at home.",
     "rv1.by": "<strong>Guy L.</strong>Skin fade · a week ago",
@@ -654,13 +654,13 @@
     "ac.cta": "Infos et inscription",
     "ac.ctaNote": "Ou appelez et demandez l'académie. Réponse sous un jour ouvré.",
 
-    "rv.eyebrow": "Ce que disent nos clients",
+    "draft.bar": "Aperçu provisoire · avis, noms et prix fictifs", "rv.eyebrow": "Avis fictifs · pas de vrais clients",
     "r4.text": "« Pendant dix ans, j'ai cherché quelqu'un qui comprenne les cheveux bouclés. Nadav a compris en cinq minutes. »",
     "r4.by": "Aviv R. · Jaffa",
     "r5.text": "« Le rasage de Moti, c'est un rituel. Je suis ressorti avec une peau de bébé et le calme d'un jour de congé. »",
     "r5.by": "Moshé K. · Herzliya",
     "dots.4": "Témoignage 4", "dots.5": "Témoignage 5",
-    "rv.count": "moyenne de 860 avis clients",
+    "rv.count": "note fictive, pas une donnée réelle",
     "rv.5": "5 sur 5", "rv.4": "4 sur 5",
     "rv1.text": "Réservé sur le site en deux minutes, et une minute après mon arrivée j'avais un espresso en main. Shira m'a fait un dégradé parfait et m'a même montré comment le coiffer chez moi.",
     "rv1.by": "<strong>Guy L.</strong>Skin fade · il y a une semaine",
@@ -745,7 +745,7 @@
       try { localStorage.setItem(STORE, lang); } catch (e) {}
       const url = new URL(location.href);
       lang === "he" ? url.searchParams.delete("lang") : url.searchParams.set("lang", lang);
-      history.replaceState(history.state, "", url);
+      try { history.replaceState(history.state, "", url); } catch (e) {}
     }
     root.classList.remove("i18n-pending");
     document.dispatchEvent(new CustomEvent("langchange", { detail: { lang } }));

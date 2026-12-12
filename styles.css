@@ -492,3 +492,6 @@ html.i18n-pending body{visibility:hidden}
   .works__grid .g__cap{padding:40px 12px 10px;font-size:.74rem}
   .works__grid .g__cap strong{font-size:1.2rem}
 }
+
+/* Draft notice */
+.draft{margin:0;padding:6px 16px;background:var(--brass-l);color:var(--black);text-align:center;font-size:.82rem;font-weight:500;line-height:1.4}
